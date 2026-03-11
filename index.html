@@ -32,7 +32,7 @@
           <strong>실무 포인트</strong>
           <ul>
             <li>스크립트 즉시 복사</li>
-            <li>자주 묻는 질문 직접 추가</li>
+            <li>Q&amp;A 검색 후 바로 전송</li>
             <li>실장 메모 로컬 저장</li>
           </ul>
         </div>
@@ -113,6 +113,38 @@
             <div id="content" class="content"></div>
           </section>
 
+          <section class="card panel qa-panel">
+            <div class="section-title small qa-headline">
+              <div>
+                <h3>디디운송 상담사 Q&amp;A v5</h3>
+                <span class="tiny">질문 검색 → 답변 복사 → 문자/채널톡 전송</span>
+              </div>
+              <div class="qa-head-actions">
+                <button id="copyQaAllBtn" class="button ghost copy-btn">전체 Q&amp;A 복사</button>
+              </div>
+            </div>
+
+            <div class="qa-toolbar">
+              <input id="qaSearchInput" class="input" type="search" placeholder="예: 계산서, 숨고페이, 식기류, 정수기, 탑차" />
+              <select id="qaCategoryFilter" class="select">
+                <option value="all">전체 Q&amp;A 카테고리</option>
+                <option value="price">가격 / 견적</option>
+                <option value="schedule">일정 / 예약</option>
+                <option value="payment">결제 / 증빙</option>
+                <option value="work">작업 / 인원</option>
+                <option value="packing">포장</option>
+                <option value="vehicle">차량</option>
+                <option value="appliance">가전 / 가구</option>
+                <option value="site">현장 환경</option>
+                <option value="cleaning">청소</option>
+              </select>
+            </div>
+
+            <div id="qaCategoryChips" class="qa-chips"></div>
+            <div id="qaSummary" class="qa-summary"></div>
+            <div id="qaList" class="qa-list"></div>
+          </section>
+
           <section class="card panel">
             <div class="section-title small">
               <h3>채널톡 응대 템플릿</h3>
@@ -123,8 +155,8 @@
 
           <section class="card panel faq-panel">
             <div class="section-title small">
-              <h3>자주 묻는 질문</h3>
-              <span class="tiny">직접 추가/삭제 가능</span>
+              <h3>직접 추가하는 FAQ</h3>
+              <span class="tiny">현장 케이스 수집용</span>
             </div>
 
             <div class="faq-form">
